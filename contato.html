@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Fora da tela</title>
+    <link rel="stylesheet" href="contato.css">
+</head>
+
+
+<body>
+
+    <header>
+        <h1>Fora da Tela</h1>
+
+        <div class="tradutor">
+            <label for="idioma">🌐 Idioma:</label>
+
+            <select id="idioma" onchange="traduzirSite(this.value)">
+                <option value="pt">🇧🇷 Português</option>
+                <option value="en">🇺🇸 English</option>
+                <option value="es">🇪🇸 Español</option>
+            </select>
+        </div>
+
+        <div class="caixa">
+            <h1><img src="img/Captura de tela 2026-12-01 091022.png" alt="banner" class="logo"></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cardapio.html">Doces</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+
+    <main id="inicio">
+
+        <!-- Imagem da doceria -->
+        <section class="banner">
+            <img src="imagem/-T6zUwtIhHdfrAW7nEoeOHpYg1pZ4tcQMUS-tnX8uKe7-u7TUlYPpSludoESiYN-lDA1eDuDaT1bOGLNgxJWE7AmV9HpEnxQP6Q3dE7aPjDwkFVDqHzlxGrG69flDk-k5a1x7YDrGCJys6hwtHAG1ZrJEmJtXZDISawSXbtXvbz4aJo525X_np5OIQZ3v70Q.jfif"
+                alt="Fundo da doceria">
+        </section>
+
+        <!-- Formulário -->
+        <section class="contato" id="contato">
+            <h2>Fale Conosco! </h2>
+            <p>
+                Tem alguma dúvida ou quer fazer
+                uma encomenda? se sim entre em contato!
+            </p>
+
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+
+                <label for="assunto">Assunto</label>
+                <select id="assunto">
+                    <option>Fazer encomenda</option>
+                    <option>Tirar uma dúvida</option>
+                    <option>Outros assuntos</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" placeholder="Digite sua mensagem..." rows="5" required></textarea>
+
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+            </form>
+        </section>
+
+        <!-- Informações -->
+        <section class="informacoes">
+            <h2>Outras formas de contato</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>📱 WhatsApp</h3>
+                    <p>(11) 90000-0000</p>
+                    <p>Faça sua encomenda!</p>
+                </div>
+
+                <div class="card">
+                    <h3>📸 Instagram</h3>
+                    <p>@foradatela</p>
+                    <p>Acompanhe nossas novidades.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🕒 Horários</h3>
+                    <p>Segunda a sábado</p>
+                    <p>9h às 18h</p>
+                </div>
+
+                <div class="card">
+                    <h3>📍 Localização</h3>
+                    <p>Av. Paulista, 1811 méqui 1000 - São Paulo - SP</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+<footer>
+    <h3 class="msfinal">🍰 Fora da Tela</h3>
+    <p>Transformando a fantasia em doces de verdade!</p>
+    <hr>
+    <p>© 2026 Fora da Tela - Todos os direitos reservados.</p>
+</footer>
+
+    <script src="tradutor.js" defer></script>
+    <!-- VLibras: tradução de conteúdo para Libras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+header {
+    padding: 20px 0;
+    background-color: rgb(246, 231, 217);
+}
+
+.caixa {
+    width: 940px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.logo{
+    width: 235px;
+    position: relative;
+    left: -350px;
+}
+
+nav {
+    position: absolute;
+    top: 120px;
+    right: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 0 0 15px;
+}
+
+nav a {
+    text-transform: uppercase;
+    color: rgb(220, 58, 134);
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: none;
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+}
+
+nav a:hover {
+    color: rgb(255, 136, 194);
+    text-decoration: underline;
+}
+
+.msfinal{
+    text-align: center;
+    color: #d63384;
+    font-style: italic;
+    font-size: 25px;
+}
+
+body{
+font-family:'DM Sans', sans-serif;
+}
+
+header{
+    text-align: center;
+    padding: 40px 20px;
+}
+.principal{
+    font-size: 40px;
+    margin-bottom: 10px;
+color: #D85B91;
+}
+.doce{
+    text-align: center;
+}
+
+
+header p{
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+body{
+    background: linear-gradient(to bottom, #f8f0e8, #ffb6c1);
+}
+
+
+
+
+.cardapio {
+    display: flex;
+    flex-direction: column;
+    gap:35px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 65px;
+    margin-top: 20px;
+}
+
+.produto{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:30px;
+    text-align: left;
+    padding: 20px;
+    border-bottom: 1px solid #9c4568;
+    min-height: 180px;
+    justify-content: space-between;
+}
+.produto img{
+ width: 250px;
+ height: 200px;
+ object-fit: cover;
+ border: 10px solid white;
+ border-bottom: 15px solid white;
+ border-radius: 2px;
+ padding: 0;
+ flex-shrink: 0;
+ box-shadow: 0 3px 10px rgba (0,0,0,0.15);
+}
+.produto:nth-child(even) img{
+    transform: translateX(20px) rotate(-3deg);
+}
+.produto:nth-child(odd) img{
+    transform: translateX(20px) rotate(3deg);
+}
+h1, h2, h3 {
+    font-family:'Playfair Display', serif;
+    color: #c2185b;
+}
+
+span{
+    padding: 10px;
+}
+
+h2{
+    font-family:'Playfair Display' , serif;
+    font-size: 46px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom:35px;
+    margin-top: 20px;
+}
+.produto h3{
+    font-family:'DM Sans', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+.informacoes{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    text-align: left;
+    flex: 1;
+    justify-content: center;
+ }
+ 
+.informacoes p{
+font-size: 15px;
+line-height: 1.6;
+margin: 0;
+ }
+
+ .informacoes span{
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+  .informacoes h3{
+    font-size: 23px;
+    margin:0;
+    text-align: left;
+  }
+
+.bebidas {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+
+.bebida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    min-height: 70px;
+}
+
+.bebida h3 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.bebida span {
+    font-size: 18px;
+    font-weight: bold;
+}
+.titul{
+     text-align: center;
+    background-color: #F2A6C7;
+    border: 3px solid #D85B91;
+    border-radius: 18px;
+    padding: 8px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+footer{
+    background-color: #ffb6c1;
+    text-align: center;
+    font-weight: bold;
+    color: #9c4568;
+    border-radius: 12px;
+    font-size: 20px;
+}
