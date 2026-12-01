@@ -219,3 +219,24 @@ footer{
     border-radius: 12px;
     font-size: 20px;
 }
+
+@media screen and (max-width: 460px) {
+    .cardapio {
+        padding: 20px;
+    }
+
+    .produto {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produto img {
+        width: 100%;
+        height: auto;
+        transform: none;
+    }
+
+    .informacoes {
+        align-items: center;
+    }
+}
